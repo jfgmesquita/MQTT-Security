@@ -25,7 +25,7 @@ The broker uses the following files to enforce TLS, authentication, and authoriz
 
 Communication flow:
 
-`mock-device` → MQTT over TLS 1.3 (port 8883) → `mosquitto-secure`
+`mock-device` → MQTT over TLS (port 8883) → `mosquitto-secure`
 
 ## Requirements
 
