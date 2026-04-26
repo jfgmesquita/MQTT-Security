@@ -6,7 +6,6 @@ mosquitto/config/pwfile
 
 # Attack logs and packet captures (generated when running attacks)
 logs/*
-!logs/.gitkeep
 
 # Node.js
 node_modules/
