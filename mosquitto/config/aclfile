@@ -1,0 +1,9 @@
+# ACL — Access Control List
+
+# mock-device: only allowed to publish on its own data topic
+user mock-device
+topic write DataTopic/MQ_DEVICE/#
+
+# monitor: read-only, anywhere (for debugging)
+user monitor
+topic read #
