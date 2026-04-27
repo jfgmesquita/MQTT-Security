@@ -9,3 +9,6 @@ logs/*
 
 # Node.js
 node_modules/
+
+# PDF
+*.pdf
