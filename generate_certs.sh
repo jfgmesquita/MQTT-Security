@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # PKI for MQTT with mTLS
 # Generates Root CA, server certificate (Mosquitto) & client certificates
-set -eu
+
+set -e
 
 CERTS_DIR="./certs"
 CA_DIR="$CERTS_DIR/ca"
