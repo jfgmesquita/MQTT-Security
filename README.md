@@ -88,5 +88,5 @@ A passive attacker capturing the traffic on port 8883 sees only TLS records of t
 ## Notes
 
 - The `device-mqtt` connector that would bridge Mosquitto to EdgeX `core-data` is not part of this project. Integrating an external mTLS broker with EdgeX in secure mode requires provisioning the certificates through OpenBao (Vault), which was out of scope. All security demonstrations live at the broker level.
-- Default credentials are intentionally weak (`mock-device123`, `monitor123`) — this is a lab environment.
+- Default credentials are intentionally weak (`mock-device123`, `monitor123`) as this is a lab environment.
 - Certificates are valid for 90 days. Re-run `./generate_certs.sh` to renew.
